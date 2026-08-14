@@ -1,0 +1,61 @@
+SET DATA TYPE:
+- The boundary condition is {}.
+- if we want to store unique element we can use set because it does not support duplicate elements.
+- set data type is unordered data type.
+- set data type is mutable data type.
+- set data type only accept immutable data type + single value data type.
+- syntax:---> var_name = {ele1, ele2, ele3, ...}
+- we can use len() ---> len(set)
+- in set we can not do indexing and slicing becoz set is unordered data type we can not predict the exact output.
+- we can not create empty set in normal way because by default it act like dictionary but we can create using the object.
+- object of set is set().
+
+Methods of set data type: total 17 methods
+Adding element into the set:
+1. add() ----> var_name.add(element) ----> element can be single value data type + immutable data type
+   - if we pass mutable list, dict, set it will show type error inside that unhashable error
+
+2. update() ----> var_name(iterable)
+   - iterables can be string, list, tuple, dict, set
+   - if we pass int, float, complex, boolean it will show error
+   - in update when we are passing iterables it removes the boundary condition when we are adding element.
+
+Removing element from the set:
+1. pop() ----> var_name.pop()
+   - It removes random element and we can not allow to pass any element inside the pop method
+2. remove()  ----> var_name.remove(element)
+   - It will remove the specific element which we need to pass inside the remove method
+   - If the specified position is not present it will show key error. 
+3. discard() ----> var_name.discard(element)
+   - same as remove but if the specified element is not it does not show any error it returns the as it is set.
+4. clear() -----> var_name.clear()
+5. del keyword ---> del var_name
+
+Other:
+1. intersection()  -----> set1.intersection(set2)  or  var1.intersection(var2)
+   - if we want to print only common element from two sets.
+   - here set1/var1 is original set and set2/var2 is specified set or reference set
+   - if we don't have any common element it will show empty set.
+
+2. symmetric_difference() -----> set1.symmetric_difference(set2)  or  var1.symmetric_difference(var2)
+   - if we want to show the uncommon element.
+   - if we don't have any common element it will show empty set.
+
+3. difference() -----> set1.difference(set2)  or  var1.difference(var2)
+   - It returns the uncommon element from the original set.
+
+Boolean methods
+1. isdisjoint() ----> var1.isdisjoint(var2)
+   - if we have any common element it will return False otherwise it returns True
+
+2. issuperset() ----> var1.issuperset(var2)
+   - if all the elements from the reference set are present in the original set then it return True otherwise it return False
+
+3. issubset() -----> var1.issubset(var2)
+   - if all the elements from the original set are present in the reference set then it return True otherwise it return False
+
+4. union() ----> var1.union(var2)
+   - if we want to merge two sets.
+
+5. copy() -----> new_var = old_var
+   - it will copying from one var to another var.

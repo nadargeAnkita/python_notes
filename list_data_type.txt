@@ -1,0 +1,99 @@
+List Data Type: Combination of homogeneous and heterogeneous elements.
+
+- Boundary condtion is '[ ]'.
+- internal representation of list ---> list() ->object
+- In list data type each element is separated by comma.
+  ex- a = [1,2,3,4]
+- List data type accepts duplicate element.
+- List data type is ordered data type.
+- List data type is mutable.
+
+syntax: var_name = [ele1, ele2, ele3, ......]
+
+
+- How to create empty list in normal way
+  var_name = []
+
+- How to create empty list by using object
+  list()  or a = list()
+
+- update syntax: --> var_name[position] = value
+
+- Adding element into the list:
+  1. append() ---->  var_name.append(element)
+     element can be single value or multi value
+    - it adds the element at the end of the list with the boundary condition.
+    - if we don't pass any element it will show error and also if we pass more than one element it will show error.
+
+  2. extend() ----> var_name.extend(iterable)
+     - In extend data type we can not pass single values data type.
+     - It add the element at the end of the list.
+     - Here the elements can be added without using the boundary condition.
+
+  3. insert() -----> var_name.insert(position, value)
+    - in insert method we can pass both single value and multi value
+    - in insert we don't pass position it will not show the error, the element is added at the end of the list.
+
+- Removing elements from the list:
+  1. pop() ----> var_name.pop()   or var_name.pop(position)
+     - removes the element from the list by using the position.
+     - if the specified position is not present it will remove the last element of the list.
+
+  2. remove() ----> var_name.remove(element)
+     - removes the element from the list by passing the element.
+     - if the specified element is not present it will show error.
+
+  3. clear() ----> var_name.clear()
+    - it removes all the elements at a time.
+
+  4. keyword - del var_name
+    - del removes the memory location of that var
+
+- count() ---> var_name.count()
+
+- index() ---> var_name.index(element, si, ei+1)
+
+- reverse() ----> var_name.reverse()
+
+- copy() --->  new_var_name = old_var_name
+  - It will copying from one variable to another variable.
+  - in normal copy / copy variable id address should be same.
+  - x = [1,2,3,4]
+    y = x ----> y = [1,2,3,4]
+  - if we do any changes in one variable the changes are also applied on another variable because they both have same id address.
+
+  - In copy method we have two types: pythontutor.com/visualize.html#mode=display
+  1. shallow copy() ---> It will copying from one variable to another variable.
+  - syntax:---> new_var_name = old_var_name.copy()
+  - In this it will have different id address for both the variables means if we done any changes in one var it won't affect another var.
+  - in case of nested list the id address of nested list from the both var should be same means if we done any changes in the main list 
+    if does not affect to other list but if we done any changes in nested list it will affect the other var also
+
+  2. deep copy()  ----> It will copying from one variable to another variable.
+  - to apply deep copy we have first import the deepcopy from copy ---> from copy import deepcopy
+  - if we don't import deepcopy it will show name error
+  - id address id different
+
+- ASCIIV:
+  - two types: 
+  1. ord() --> ordinal  --> always it will accept one character with quotes.
+  - ord('character')
+  - here we pass the character we get the number or ascii number
+  - A-Z ---> 65 - 90, a-z ---> 97-122, 0-9---> 48-57
+  2. chr() --> character -->
+  - char(number)
+  - here we pass the number we get the character as output
+
+- sort() ---> var_name.sort()  or  var_name.sort(reverse=False)  or  var_name.sort(reverse=True)
+  - it will only accept homogeneous data types
+  - by default it will order ascending to descending
+  - if in the list we have duplicates it acts like first come first serve 
+  - for character:
+    v_n.sort(key=len, reverse=False)---> Asc -> des  / v_n.sort(key=len, reverse=True)---> des -> asc
+
+- Sequence Data Type - which data type we are doing indexing and slicing that type of data we can call it sequence data type
+ex. string, list, tuple
+- Iterable data type - all collection data type we can call it as a iterable 
+ex. string, list, tuple, set, dictionary
+- All sequence data type are iterable but all iterable are not sequence data type.
+

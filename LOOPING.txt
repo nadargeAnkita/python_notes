@@ -1,0 +1,174 @@
+LOOPING:
+Looping is the process of executing the block of code again and again until condition becomes false.
+Set of instruction it will execute again and again until condition become false.
+
+Types of Looping:
+1. FOR LOOOP:
+- when we know the number of iterations we use for loop.
+- in for loop increment and decrement it will happen internally (we can not do manually).
+- for loop has 8 syntax:
+
+- 1. Traversing syntax:--> for var in iterable:
+                           <tab> statement
+    - group of data we have to print one by one we use traversing syntax
+    - 'for' --> start the code
+    - 'var' --> temporary_variable or start_point. In the place of var we can use any character because it will hold the iterable data
+    - 'in' --> membership operator
+    - 'iterable' --> all collection data type (string, list, set, tuple, dict)
+    - ':' --> if we miss it will show syntax error
+    - if we miss tab space it will indentation error
+    - 'statement' --> block of code
+
+- 2. range() syntax
+    - it is inbuild function
+    - why range function ? ---> if we want to print sequence of number. ex 1 2 3 4 5
+    - syntax:--> for var in range(start_point, end_point+1, step_value):
+                 <tab>  statement
+  
+                 for var in range(start_point, end_point-1, -step_value):
+                 <tab>  statement
+    - range function always accept number, it won't accept any character
+    - inside range function if we pass single number always it will end number.
+
+- 3. reversed() syntax
+    - it is inbuilt function used to reverse all type of collection(iterable) data type
+    - in this if we done operations data will convert to object address --> object address data again convert to readable format using two ways 1. typecasting 2. looping
+    - syntax for typecasting: --> list(reversed(iterable))
+                                  set(reversed(iterable))
+                                  tuple(reversed(iterbale))
+                                  dict(reversed(iterable))
+                                  str(reversed(iterable))
+   - syntax for looping: --> for var in reversed(iterable):
+                                  statement
+
+- 4. enumerate() syntax
+   - it is inbuilt function used to print both position and character
+   - to convert into readable format use typecasting and looping
+   - syntax: --> enumerate(iterable) - data will convert to object address --> object address data again convert to readable format using two ways 1. typecasting 2. looping
+   - syntax for typecasting: --> list(enumerate(iterable))
+                                 set(enumerate(iterable))
+                                 tuple(enumerate(iterable))
+                                 dict(enumerate(iterable))
+                                 str(enumerate(iterable))
+   - syntax for looping: --> for var in enumerate(iterable):
+                                 statement
+   - output of enumerate function --> (position, value)
+   - to print only the position and only characters using enumerate use two variables first var points to the position and second var points to the character
+
+- 5. zip() syntax
+   - it is inbuilt function if we want to match position to position of elements 
+   - syntax:--> zip(iterable1, iterable2, ....) - data will convert to object address --> object address data again convert to readable format using two ways 1. typecasting 2. looping
+   - the length of all iterable should be same if it's not same data will be loss
+
+- 6. zip_longest() syntax
+   - to avoid the data we will use zip_longest()
+   - to use zip_longest first we have import module --> from itertools import zip_longest
+   - syntax:--> zip_longest(iterable1, iterable2,..., fillvalue = (value1, value2)) - data will convert to object address --> object address data again convert to readable format using two ways 1. typecasting 2. looping 
+
+- 7. sorted() syntax
+   - it is inbuilt function
+   - sorted() method is used to sort all type of iterables unlike sort because sort only work for list data type
+
+- 8. defaultdict() syntax
+
+
+
+
+
+NESTED FOP LOOP
+- for loop inside another for loop
+- syntax:-->  for outer in iterable:
+                   statement
+                   for inner in iterable:
+                       statement
+
+- for one outer iteration the inner for loop execute completely 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. while loop:
+- when we don't know the number of iterations we use while loop.
+- in while loop we have to increment and decrement manually
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,20 @@
+String Formatting :
+- Inserting the variable / values into a string.
+- Types of string formatting:
+  1. formatting with placeholder - %
+     - %s ---> string data type
+     - %d ---> integer data type
+     - %f ---> float data type
+  
+     ex. s = "My name is %d and my age is %d"%("Ankita",21) ---> My name is Ankita and my age is 21
+
+  2. .format method - {}
+     - ex. a = "My name is {} and my age is {}".format("Ankita", 21) --> print(a) --> My name is Ankita and my age is 21
+
+  3. formatting with f-literals 
+     - In given statement we have to use curly ({}) braces and 
+     - inside the curly braces we have to pass the variable name and 
+     - before the quotes we have to mention either f/F
+     ex. msg = f"My name is {name} and my age is {age}"
+         print(msg)
+         My name is Ankita and my age is 21

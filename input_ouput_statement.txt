@@ -1,0 +1,18 @@
+Input:
+- It is a inbuilt method used to take input from the user.
+- syntax: var = datatype(input("message")
+- for string datatype no need to mention the str datatype by default it consider it as a string.
+- by default input() will takes string as default value.
+  var = input("enter string:")
+- for collection datatype instead of writing the datatype of them write 'eval'.
+  ex: c = eval(input("Enter set data:"))
+      print(c, type(c))
+- eval():---> it is a inbuilt function used to take input from the user specially for collection data type.
+  syntax: var = eval(input("message"))
+
+
+Print statement or Output statement:
+- To display output in python [on screen] we use print().
+- syntax: print(val1, val2, ...., valn, end = ' ', sep = ' ')
+- by default separator will take space as value
+- by default end will take next line as value

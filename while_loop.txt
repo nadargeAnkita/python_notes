@@ -1,0 +1,8 @@
+WHILE LOOP
+- A set of instruction or block of code which will execute repeatedly until the condition is satisfied.
+- syntax:--> initialization 
+             while <code>:
+                statement/logic
+                updation
+- if we skip the updation the loop will go in infinite loop
+- if we skip the initialization it will show the error

@@ -1,0 +1,164 @@
+Operators:
+- Operators are pre-defined operations which performs the specific operations.
+- There are 7 types of operators in python:
+  1. Arithmetic Operators: 
+  2. Relational Operators: 
+  3. Logical Operators
+  4. Assignment Operators
+  5. Bitwise Operators
+  6. Membership Operators
+  7. Identity Operators
+
+1. Arithmetic Operators:
+- It is used to perform basic operations like addition, subtraction, multiplication, division etc
+- There are 5 types of Arithmetic Operators:
+  1. Addition:--> op1 + op2 ---> support all individual data and collection data type except set, dict
+  2. Subtraction ---> op1 - op2 ---> support all individual data and set.
+  3. Multiplication ---> op1 * op2 ---> support all individual data type.
+  4. Division 
+     - True Division ---> quotient --> op1 / op2
+     - Floor Division ---> int part of quotient --> op1 // op2
+     - Modulo ---> Remainder ---> op1 % op2
+  5. Power ---> duplicate the op specified number of times ---> op1 ** n
+
+
+2. Relational Operators:
+- Relational operators are used to perform the relational operations.
+- There are 6 types of Relational Operators:
+  1. Relational equals to (==) ---> syntax: op1 == op2 
+  2. Relational not equals to (!=) ---> syntax: op1 != op2 
+  3. Relational Greater Than (>) ---> syntax: op1 > op2 
+  4. Relational Lesser Than (<) ---> syntax: op1 < op2 
+  5. Relational greater than or equals to (>=) ---> syntax: op1 >= op2 
+  6. Relational lesser than or equal to (<=) ---> syntax: op1 <= op2 
+
+3. Logical Operators:
+- Performs logical operations and give the result in True or False
+- There are 3 types of logical operators:
+  1. Logical and(and) ---> used to perform logical 'and' operations.
+     - syntax: op1 and op2
+     - If the 'operand 1' is Non-Default Value then the result must be always 'operand 2'.
+     - If the 'operand 1' is Default Value then the result must be always 'operand 1'.
+  
+  2. Logical or(or) ----> used to perform logical 'or' operations.
+     - syntax: op1 or op2
+     - If the 'operand 1' is Non-Default Value then the result must be always 'operand 1'.
+     - If the 'operand 1' is Default Value then the result must be always 'operand 2'.
+
+  3. Logical not(not) ---> used to perform logical 'not' operation.
+     - syntax: not op1
+     - It only use one operand.
+     - If the operand is Default Value it returns --> True
+     - If the operand is Non-Default Value it returns ---> False
+
+
+4. Bitwise Operators:
+- It will convert the given integer number into binary digits and perform bit by bit operation.
+- There are 6 types of Bitwise Operators.
+
+  1. Bitwise and operator(&) ---> It will convert the given integer number into binary value and perform bit by bit 'and' operation.
+     Syntax: op1 & op2
+     Truth Table:
+     op1     op2    result
+      0       0       0
+      0       1       0 
+      1       0       0
+      1       1       1
+
+  2. Bitwise or (|) ---> It will convert the given integer number into binary value and perform bit by bit 'or' operation.
+     Syntax: op1 | op2
+     Truth Table:
+     op1     op2    result
+      0       0       0
+      0       1       1
+      1       0       1
+      1       1       1
+
+  3. Bitwise xor(^) ---> If the both operands are same then output will be zero.
+     Syntax: op1 ^ op2
+     Truth Table:
+     op1     op2    result
+      0       0       0
+      0       1       1
+      1       0       1
+      1       1       0
+
+  4. Bitwise not (~) ---> It will invert the result. (positive --> negative, negative --> positive)
+     - syntax: ~ op1
+     - Formula: -(op1 + 1)
+
+  5. Bitwise left shift (<<) ---> It will shift the position of binary digits towards L.H.S
+     - syntax:-  op1 << n ---> 'n' must be integer
+     - add 'n' zeros at end
+     - ex: 14 << 2 ---> 56
+  
+  6. Bitwise right shift (>>) ---> It will shift the position of binary digits towards R.H.S
+     - syntax:  op1 >> n
+     - remove 'n' number from end.
+     - ex: 17 >> 3 ---> 2
+
+5. Assignment Operator:
+   - To assign any value to a variable we required assignment operator.
+   - syntax: var = value
+   - a = 10 
+     a ==> 10
+     a = 10 + 2
+     a ====> 12
+     a = a + 2 ---> 12 + 2 = 14
+     a += 6 ---> 14 + 6 = 20
+
+6. Membership Operator:
+   - It will check whether the specified value is present in the collection or not.
+   - There are 2 types:
+     1. in operator:
+        - It will give the result as True when the value is present in the collection.
+        - syntax: value in collection
+        - We can check: 1.value in collection 2.collection in nested collection but not collection in collection and value in individual    
+        - ex: 10 in (10, 20, 30) ====> True
+              [10, 20] in [[10, 20], 30] ===> True
+              70 in (10, 20, 30) ====> False
+     
+     2. not in operator:
+        - It will give the result as True only if value is not present in the given collection.
+        - syntax: value not in collection
+        - ex: 10 not in (34, 56) ===> True
+              12 not in (12, 45, 34) ===> False
+
+
+7. Identity Operator:
+   - It will check whether the memory address of given operand.
+   - There are 2 types:
+     1. is operator: 
+        - It will give True if both the operand have same memory address.
+        - syntax: op1 is op2
+        - ex: c = 10
+              d = 10
+              c is d ===> True
+              
+              c = 10.0
+              d = 10
+              c is d ===> False
+  
+              s = [10, 20, 39]
+              f = s.copy()
+              f
+              [10, 20, 39]
+              s
+              [10, 20, 39]
+              id(f)
+              2671346717056
+              id(s)
+              2671390454848
+              s is f ===> False
+
+     2. is not operator:
+        - It will give True if both the operand have different memory address.
+        - syntax: op1 is not op2
+        - ex: c = 10
+              d = 10
+              c is not d ===> False
+          
+              c = 10
+              d = 10.0
+              c is not d ====> True
+    

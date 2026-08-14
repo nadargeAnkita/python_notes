@@ -1,0 +1,11 @@
+TRANSFER STATEMENT/KEYWORD
+break keyword
+- it will break/stop the execution immediately when the condition becomes true and prints the previous data.
+
+
+continue keyword
+- it we want to skip the current iteration we use continue
+
+
+pass or ... keyword
+- if we forgot the code and not able to write the code but still wants to execute without showing the indentation error we use pass keyword it holds the particular space/block.

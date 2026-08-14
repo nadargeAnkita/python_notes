@@ -1,0 +1,174 @@
+INDIVIDUAL DATA TYPES:
+
+1. Integer Data Type:
+It is a real number without decimal point in it.
+int value can be both +ve and -ve
+The range of int is from: -8 to +8
+
+Every data type will consist of 2 values:
+1. default value
+2. non-default value
+
+1. default value: it is nothing but starting value or initial value.
+syntax to check default value:
+>>>data type()(int()>>>0.0)
+default values are internally considered as False.
+Other than the default values are known as non-default value.
+ 
+Non-default value will always be True ex a = 15.5
+To prove 15.5 is a float we want type() function
+
+- bool() function:
+a = 2
+print(bool(2))
+>>>True
+
+
+
+
+
+2. Float Data Type:
+It is a real number with decimal point in it.
+float value can be both +ve and -ve
+The range of float is from: -8 to +8
+
+Every data type will consist of 2 values:
+1. default value
+2. non-default value
+
+1. default value: it is nothing but starting value or initial value.
+syntax to check default value:
+>>>data type()(float()>>>0.0)
+default values are internally considered as False.
+Other than the default values are known as non-default value.
+ 
+Non-default value will always be True ex a = 15.5
+To prove 15.5 is a float we want type() function
+
+- bool() function:
+a = 2.5
+print(bool(a))
+>>>True
+
+18.45 -->float
+.45 --->float
+ . ---> False
+
+45 ---> floating value
+. ---> decimal point
+18 ---> decimal value/integer value
+
+
+
+
+
+3. Complex Data Type:
+syntax: var = a+bj
+a ---> Real part
+b ---> imaginary part
+j ----> imaginary value
+
+It is nothing but the combination of imaginary part and real part with imaginary value.
+-Here value of 'a' can be 'zero'
+ex: var = 0+bj
+-value of 'b' can also be 'zero'
+var = 0+0j -->oj
+-value of 'b' can't be a None
+ex: v = 5+j -->Error
+
+We can write the syntax(a+bj) by shifting the position (bj+a) but complete reverse of syntax is not possible.
+ex: v = 4+5j, b = 5j+4
+
+in place 'j' we can only replace 'J'.
+
+
+
+
+
+4. Boolean Data Type:
+- It is a individual data type which will consist of only two values in it(True, False).
+- Non default value for Boolean is True.
+- Default value is False.
+- The Boolean values True and False are considered are special keywords in python becoz:
+  - Starts with upper case character
+  - Can assign them as value to a variable
+
+
+
+
+TYPE CASTING:
+- Converting one data type to another data type.
+- datatype(var_name)
+
+- Integer: It is a real number without any decimal point in it.
+i> int ---> int ===> True
+2> int ---> float ===> True
+3> int ---> complex ===> True
+4> int ---> bool ===> True
+5> int ---> str ====> True
+6> int ---> list ===> False
+7> int ---> tuple ===> False
+8> int ---> set ===> False
+9> int ---> dict ===> False
+
+- float: It is a real number with any decimal point in it.
+i> float ---> float ===> True
+2> float ---> int ===> True
+3> float ---> complex ===> True
+4> float ---> bool ===> True
+5> float ---> str ====> True
+6> float ---> list ===> False
+7> float ---> tuple ===> False
+8> float ---> set ===> False
+9> float ---> dict ===> False
+
+- complex: combination of real and imaginary part.
+i> complex ---> float ===> False
+2> complex ---> int ===> False
+3> complex ---> complex ===> True
+4> complex ---> bool ===> True
+5> complex ---> str ====> True
+6> complex ---> list ===> False
+7> complex ---> tuple ===> False
+8> complex ---> set ===> False
+9> complex ---> dict ===> False
+
+- Boolean: It is a individual data type which will consist of only two values in it(True, False).
+i> complex ---> float ===> True
+2> complex ---> int ===> True
+3> complex ---> complex ===> True
+4> complex ---> bool ===> True
+5> complex ---> str ====> True
+6> complex ---> list ===> False
+7> complex ---> tuple ===> False
+8> complex ---> set ===> False
+9> complex ---> dict ===> False
+
+- str: combination of homogeneous _ heterogeneous
+- In string if we type cast for individual data type, containing alphabet values, then it is supported only for bool data type.
+- In string if we consist of int values ['123'], then it can be type casted for all the individual data type value.
+
+ex: a = 'missing'
+i> a ---> float ===> False
+2> a ---> int ===> False
+3> a ---> complex ===> False
+4> a ---> bool ===> True
+5> a ---> str ====> True
+6> a ---> list ===> True
+7> a ---> tuple ===> True
+8> a ---> set ===> True
+9> a ---> dict ===> False
+
+ex: b = '456'
+i> b ---> float ===> True
+2> b ---> int ===> True
+3> b ---> complex ===> True
+4> b ---> bool ===> True
+5> b ---> str ====> True
+6> b ---> list ===> True
+7> b ---> tuple ===> True
+8> b ---> set ===> True
+9> b ---> dict ===> False
+
+
+

@@ -1,0 +1,27 @@
+Q. What is the meaning of a dynamically typed language?
+A language where you don't need to declare the variable's type in advance — the type is decided automatically based on the value assigned, and that check happens at runtime rather than compile time.
+
+Q. Difference between statically typed and dynamically typed language?
+In statically typed languages (Java, C, C++), you must declare the data type before using the variable, and type-checking happens at compile time. In dynamically typed languages (Python, JavaScript), the type is inferred automatically from the assigned value at runtime, a variable can be re-bound to a different type later, and type errors only surface when that line actually executes.
+
+Q. Is Python weakly typed or strongly typed?
+Strongly typed — even though you don't declare types upfront, Python does not silently convert between incompatible types (e.g., string + int raises a `TypeError` instead of auto-coercing). This is different from a language like JavaScript, which is both dynamically and  weakly typed.
+
+Q. What is Python and its features? 
+Python is a high-level, general-purpose, object-oriented, interpreted, dynamically-typed, platform-independent language used for web dev, AI/ML, data analysis, automation, etc.
+
+Q. How Compilation Happens in Python?
+```
+Code Editor → Source File (.py) → Compiler → Byte Code (.pyc) → PVM (Python Virtual Machine) → Running Program / Output
+```
+Explanation (step by step):
+1. The source code is saved with a .py extension.
+2. This file is fed as input to the compiler, which checks the syntax and converts the code into byte code.
+3. This byte code is then fed as input to the interpreter.
+4. The interpreter, with the help of the PVM (Python Virtual Machine), executes the byte code and produces the required output.
+5. PVM creates a virtual runtime environment for executing the code.
+
+Note: Compilation in Python happens implicitly (internally) — the programmer never has to run a separate compile step manually (unlike C/C++).
+
+Q. why Python is called "interpreted" even though there IS a compile step?
+When we run a Python program, the .py source file is first checked for syntax and compiled internally into byte code — this happens automatically, we don't trigger it ourselves. That byte code is platform-independent, and it's then executed by the Python Virtual Machine, which interprets it line by line and produces the output. Because of this two-step process — compile to byte code, then interpret — Python is technically a hybrid of compiled and interpreted execution, though we commonly just call it an interpreted language since there's no separate manual compile step like in C or C++.

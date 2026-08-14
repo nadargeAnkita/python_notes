@@ -1,0 +1,31 @@
+# Conditional Statement:
+- Control the flow of program execution based on the condition.
+- Types of conditional statements:
+  1. simple if / if condition
+     - If the given condition is working/satisfied it will execute the true state block.
+     - If the given condition is not working/satisfied it will show blank space.
+
+            start
+              |
+              |
+          condition
+              |
+              |
+         _______________
+     true|             |false           
+         |             |
+  it will execute    it will skip the code
+  true state block    and show the blank space
+
+    - syntax:
+        if condition:
+            statement
+    - Here 'if' is keyword and statement is true state block
+    - space before statement is tab space if we miss the the tab space it will show indentation error
+    - if we miss colon(:) it will show syntax error --> code is started
+    - condition ---> expression : True/False
+  
+  2. if - else condition
+  3. elif condition
+  4. nested if-else condition
+  

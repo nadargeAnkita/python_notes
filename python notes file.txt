@@ -1,0 +1,291 @@
+# What is Python? / Definition:
+Python can be defined in any of these ways (interviewers accept any):
+- Python is a general-purpose, high-level programming language.
+- Python is a high-level programming language.
+- Python is an object-oriented programming language.
+
+Where Python is used:
+1. Desktop applications
+2. Web applications
+3. Game development
+4. Machine Learning
+5. Artificial Intelligence applications
+6. Data Analysis / Data Science
+7. Testing / Automation
+
+# History of Python:
+Developed by Guido van Rossum.
+Started in 1989.
+Released in 1991 (20 Feb).
+Created to make programming simple and readable.
+Named after Monty Python's Flying Circus (not the snake).
+
+# Core Terminology:
+
+- Language - Medium of communication between two humans - English, Hindi, Kannada 
+
+- Programming Language - Medium of communication between humans and machines | Python, Java, C, C++ 
+
+- Program - A set of instructions given to a machine to perform a task and produce a result | `a=5; b=10; print(a+b)` → Output: `15` 
+
+- High-Level Language - Easy for humans to read/write; needs a compiler/interpreter to convert to machine code | Python, Java, C, C++ 
+
+- Low-Level Language - Understood directly by the machine (binary) | Machine language, Assembly 
+
+- Machine Language - Lowest-level language; written in binary (0s and 1s); executed directly by CPU, no translator needed, very fast but hard to write | `10101010 11001100` 
+
+- Assembly Language - Slightly higher than machine language; uses mnemonics; needs an assembler to convert to machine code; CPU cannot run it directly | `MOV AX, 10` / `ADD AX, 20` 
+
+- Difference between machine language and assembly language — machine language is pure binary executed directly by CPU; assembly uses mnemonics/short codes but still needs an assembler to translate it into machine code before the CPU can run it.
+
+
+# Features of Python:
+1. Simple and easy to learn
+2. High-level programming language
+3. Dynamically types language
+4. Platform Independent
+5. Interpreted language
+6. Cross - platform support
+7. Supports Dynamic memory allocation
+
+
+# How Compilation Happens in Python?
+```
+Code Editor → Source File (.py) → Compiler → Byte Code (.pyc) → PVM (Python Virtual Machine) → Running Program / Output
+```
+Explanation (step by step):
+1. The source code is saved with a .py extension.
+2. This file is fed as input to the compiler, which checks the syntax and converts the code into byte code.
+3. This byte code is then fed as input to the interpreter.
+4. The interpreter, with the help of the PVM (Python Virtual Machine), executes the byte code and produces the required output.
+5. PVM creates a virtual runtime environment for executing the code.
+
+Note: Compilation in Python happens implicitly (internally) — the programmer never has to run a separate compile step manually (unlike C/C++).
+
+
+# why Python is called "interpreted" even though there IS a compile step?
+When we run a Python program, the .py source file is first checked for syntax and compiled internally into byte code — this happens automatically, we don't trigger it ourselves. That byte code is platform-independent, and it's then executed by the Python Virtual Machine, which interprets it line by line and produces the output. Because of this two-step process — compile to byte code, then interpret — Python is technically a hybrid of compiled and interpreted execution, though we commonly just call it an interpreted language since there's no separate manual compile step like in C or C++.
+
+
+# checking Python interpreter path:
+```python
+import sys
+sys.executable
+```
+
+# Keywords: Keywords are reserved/predefined words in Python that carry a special meaning to the interpreter.
+
+Key rules:
+1. Keywords are case-sensitive (`True` is a keyword, `true` is not).
+2. Python has a total of 35 keywords (may vary slightly by version — this is Python 3.x count).
+3. We cannot use a keyword as a variable name (cannot assign a value to a keyword).
+
+How to view all keywords (grouped/help format)
+```python
+help('keywords')
+```
+
+How to view all keywords as a list
+```python
+import keyword
+keyword.kwlist
+```
+
+How to check whether a given word IS a keyword
+```python
+import keyword
+keyword.iskeyword("keyword_to_check")
+```
+
+
+# Variables: A variable is a container that holds data/information. It is a name given to a memory location that holds the actual value.
+```python
+name = "Baby"
+ name  -> the container (variable)
+ "Baby" -> the information stored
+```
+A variable can hold objects of different types (dynamic typing).
+- Syntax: `var_name = value`
+
+Types of variable declaration
+```python
+- Single variable declaration
+a = 10
+name = "Prince"
+
+- Multiple variables, same line, different values
+a, b, c = 10, 20, 30
+
+- Multiple variables, same value
+a = b = c = 100
+
+- Dynamic typing — no need to declare type
+x = 10        # int
+x = "Hello"   # now string (re-assigned dynamically)
+```
+
+
+# type() function:
+`type()` is used to find the data type of a variable/value.
+```python
+x = 10
+y = "Python"
+print(type(x))   # <class 'int'>
+print(type(y))   # <class 'str'>
+```
+
+
+# id() function:
+`id()` is used to find the memory address (identity) of an object.
+```python
+a = 10
+b = 10
+print(id(a))
+print(id(b))
+```
+For small integers, `id(a)` and `id(b)` may be the same because Python caches/reuses small integer objects (interviewers sometimes probe this "integer caching" behavior).
+
+
+
+# Memory Management in Variables (RAM, Stack, Heap, Reference Counting):
+
+Theory: When we want to execute any code in Python, RAM (Random Access Memory) is required. RAM is divided into two parts:
+1. STACK - Stores variables/pointers in an organized/orderly manner. Also called the "mainframe" area used for execution.
+2. HEAP - Stores the actual values/objects, stored randomly/unorganized. 
+Example:
+a = 10
+b = 20
+c = 40
+- `a`, `b`, `c` (the variable names/pointers) are stored in the STACK.
+- `10`, `20`, `40` (the actual values) are stored in the HEAP, each with a reference count.
+
+
+
+# Identifier Rules:
+Rule 1
+In identifier part we can use alphabet (upper/lower/combination)
+
+Rule 2
+In identifier part should not start with number but we can use in between /last
+
+Rule 3
+In identifier part we can not use special characters except underscore
+
+Rule 4
+In identifier part we can not use keywords
+
+Rule 5
+In identifier part we can pass unlimited characters but according to the PEP8 Rule we can pass 79 characters
+
+
+
+# How to check whether the given identifier name is valid or not
+ans--> we have to follow the following syntax
+"identifier_part".isidentifier()
+
+If the rule is valid output is True otherwise False
+
+
+
+# Data Type:
+A Data Type is the type of data that is stored in a variable or memory location.
+Data Type
+├── Single-value data type
+│     ├── Numeric data type
+│     │     ├── int
+│     │     ├── float
+│     │     └── complex
+│     └── Boolean data type
+│           ├── True
+│           └── False
+└── Multi-value data type   (e.g., list, tuple, set, dict — store multiple values)
+
+
+- we check type of data as follow:
+     type(var_name)
+
+
+# String data type:
+A string is a sequence of characters (which can include numbers, special characters, etc.) enclosed within quotes.
+single quotes: ' ' - Normal, simple strings
+
+Double qoutes: " " - Used when the sentence itself contains an apostrophe (avoids syntax errors), e.g., "It's fine"
+
+Single triple quotes: ''' ''' - Multi-line strings/paragraphs; also used for multi-line comments
+
+Double triple quotes: """ """ - Same as above — multi-line strings and comments
+
+String data type accept repeated or duplicate characters.
+String data type is ordered data type.
+String data type is immutable data type.
+
+
+- Immutable Data Type - We can not change the original object but can do the modifications.
+
+
+
+# len(): is used to check the number of characters present in the given string.
+
+
+
+       
+# Indexing:
+Indexing is the process of extracting single-single characters.
+
+There are two types of indexing:
+1. Forward Indexing (also called positive indexing): it works from left to right.
+   It starts from 0.
+2. Backward Indexing (also called negative indexing): it works from right to left.
+   It starts from -1.
+
+In indexing if the required position is not present it will show index error.
+
+Syntax: var_name[position]
+Example:
+y = "python"
+y[3] -> output: h
+y[-5] -> output: y
+y[-2] -> output: o
+
+
+
+# Slicing:
+Slicing is the process of extracting multiple characters.
+
+There are three types of slicing:
+1. Forward slicing (also called positive slicing).
+2. Backward slicing (also called negative slicing).
+3. Combination (positive + negative)
+
+1. Forward slicing:
+- also called positive slicing
+- it works from left to right
+- starts from 0.
+
+syntax:  var_name[start_position : end_position + 1 : step-value]
+
+start_position --> By default it will take 0
+end_position --> By default it will take length of string OR by default it will consider the whole string.
+step-value --> By default it will take 1.
+
+example:
+x = "Python"
+x[0 : 2 : 1] --> output: 'Py'
+x[0 : 3 : 1] --> output: 'Pyt'
+
+
+Why +1?
+If we want to include previous character 
+
+end_position + 1 internally works (n-1).
+
+2. Backward Slicing:
+- also called negative slicing
+- it works from right to left
+- starts from -1.
+
+syntax: var_name[-start_position : -(end_position - 1) : -step-value]
+
+start_position --> by default it will take -1
+end_position --> by default it will take length of the string
+step-value --> it is mandatory otherwise it will show empty string.

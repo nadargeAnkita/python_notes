@@ -1,0 +1,62 @@
+python:
+
+Tuple Data Type:
+Tuple data type is identify by using ().
+object will be: tuple() --> internaly represent by using object 'tuple()'
+
+tuple is combination of homogeneous and heterogeneous element.
+Homogeneous ---> same type of data ----> ex. x = (1, 2, 3, 4)
+Heterogeneous ---> different type of data -----> ex. a = (11, 12, True, "abc", "$")
+
+
+In tuple data type each element separated by comma.
+
+In tuple data type boundary condition is not mandatory but comma is mandatory.
+ex. a = (1, 2, 3, 4)
+    b = 1, 2, 3, 4, 5 ----> this is also accepted in tuple is also shows the type as tuple ( <class 'tuple'> )
+
+Tuple accepts duplicate elements.
+Tuple is ordered data type.
+Tuple data type is immutable and we can not do any modification also.
+becoz tuple has very limited method, it won't support assignment operator, once boundary condition is applied we can not do any modification becoz to add or remove we don't have any methods in tuple.
+There are only two methods : 1. count()  2. index()
+To do modification take heterogeneous tuple and perform the modification.
+t = (34, ["abc", "walmart", "python"], 600, {67,909})
+t
+(34, ['abc', 'walmart', 'python'], 600, {67, 909})
+t[1]
+['abc', 'walmart', 'python']
+t[1][1]=100
+t
+(34, ['abc', 100, 'python'], 600, {67, 909})
+
+
+but we can do modification by using indexing.
+
+Syntax: var_name = (ele1, ele2, ele3,..)
+
+Tuple also use len() function.
+
+- How to create empty tuple in normal way ---> var_name = ()
+- How to create empty tuple by using object ---> tuple() or var = type()
+
+- How to create single value tuple
+a = (900,)
+type(a)
+<class 'tuple'>  ---> becoz we have added comma .
+
+Immutable:--> here we can not change original object but we can do modification.
+example: string, tuple
+
+Mutable:--> Here we can change the original object.
+examples: list, set, dictionary.
+
+
+In tuple also indexing is same as string.
+
+In tuple count() methods we can not pass start and end index like in string count() method.
+string count() method syntax:---> var_name.count('substring',si, ei+1)
+Tuple count() method syntax:---> var_name.count(element)
+
+Hashable-->immutable
+unhashable-->mutable

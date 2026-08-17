@@ -77,7 +77,7 @@ num = int(input("Enter the number: "))
 i = 1
 mul = 1
 while i<=num:
-    if num % 2 == 0:
+    if i % 2 == 0:
         mul *= i
     i += 1
 print(mul)
@@ -270,3 +270,126 @@ else:
 
 
     
+# wap to print python for 5 times
+# i = 0
+# while i < 5:
+#     print("python")
+#     i += 1
+
+
+# wap to print n natural numbers
+# n = int(input("Enter the value of n: "))
+# i = 1
+# while i <= n:
+#     print(i)
+#     i += 1
+
+
+# wap to print multiplication table of n
+# n = int(input("Enter the value of n: "))
+# i = 1
+# while i <= 10:
+#     print(n, "x", i, "=", n * i)
+#     i += 1
+
+
+# wap to find the sum of n natural numbers
+# n = int(input("Enter the value of n:"))
+# i = 1
+# sum = 0
+# while i <= n:
+#     sum += i
+#     i += 1
+# print("Sum of", n, "natural numbers is:", sum)
+
+
+# wap to find the product of n natural numbers or factorial of a number
+# n = int(input("Enter the value of n:"))
+# i = 1
+# product = 1
+# while i <= n:
+#     product *= i
+#     i += 1
+# print("Product of", n, "natural numbers is:", product)
+
+
+# wap  to run infinite loop until user enters the correct password
+# correct_password = "python123"
+# while True:
+#     password = input("Enter the password: ")
+#     if password == correct_password:
+#         print("Access granted!")
+#         break
+#     else:
+#         print("Incorrect password. Try again.")
+
+
+# wap to print all the characters of a string
+# s = input("Enter the string:")
+# i = 0
+# while i < len(s):
+#     print(s[i])
+#     i += 1
+
+
+# wap to find the sum of cube of a number in a string
+# num = int(input("Enter the number: "))
+# sum = 0
+# while num > 0:
+#     digit = num % 10
+#     sum += digit ** 3
+#     num = num // 10
+# print(sum)
+
+
+# wap to find the sum of cube of a number in a string
+# num = input("Enter the number: ")
+# sum = 0
+# for digit in num:
+#     cube = int(digit) ** 3
+#     sum = sum + cube
+# print(sum)
+
+
+# wap to find the greatest number in a given list of integers
+# lst = eval(input("Enter the list of integers:"))
+# i = 0
+# max_num = 0
+# while i < len(lst):
+#     if isinstance(lst[i], int):
+#         if lst[i] > max_num:
+#             max_num = lst[i]
+#     i += 1
+# print("The greatest number in the list is:", max_num)
+
+
+# wap to find the sum of all the odd numbers between the given range
+# n = int(input("Enter the range: "))
+# i = 0
+# sum = 0
+# while i <= n:
+#     if i % 2 == 1:
+#         sum += i
+#     i += 1
+# print(sum)
+
+
+# WAP to remove duplicates from a list without converting into set
+# lst = eval(input("Enter the list: "))
+# new_lst = []
+# i = 0
+# while i < len(lst):
+#     if lst[i] not in new_lst:
+#         new_lst.append(lst[i])
+#     i += 1
+# print(new_lst)
+
+
+# wap to extract all the even integers present in a tuple at odd index
+# t = eval(input("Enter the integers: "))
+# i = 0
+# while i < len(t):
+#     if i % 2 == 1:
+#         if t[i] % 2 == 0:
+#             print(t[i])
+#     i+=1

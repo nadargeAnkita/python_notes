@@ -39,10 +39,32 @@
 #            print(j)
 
 
-s = "good afternoon"
-# for i in enumerate(s):
-#     print(i)
-for i in s:
-    # print(enumerate(s))
-    print(list(enumerate(s)))
+# s = "good afternoon"
+# # for i in enumerate(s):
+# #     print(i)
+# for i in s:
+#     # print(enumerate(s))
+#     print(list(enumerate(s)))
     
+
+
+
+#111. wap to get the following output without length function
+# S = "power star"
+# Out = {'power':5, 'star':4}
+# dict = {}
+# count = 0
+# for i in S.split():
+#     for j in i:
+#         count += 1
+#     dict[i] = count
+#     count = 0
+# print(dict)
+
+
+
+# 112. wap to getthe followig output
+s = 'power star'
+# out = {'power':2, 'star':1} (no. of vowels is key)
+
+
